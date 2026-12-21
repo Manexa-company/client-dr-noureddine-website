@@ -15,8 +15,8 @@
   "postal_code": null,
   "maps_url": null,
   "geo": null,
-  "whatsapp_number": "213794485511",
-  "whatsapp_display": "+213 794 48 55 11",
+  "whatsapp_number": "213772650144",
+  "whatsapp_display": "+213 772 65 01 44",
   "whatsapp_message_ar": "السلام عليكم، حاب ندير فحص السمع",
   "whatsapp_message_fr": "Bonjour, je souhaite prendre rendez-vous pour un bilan auditif",
   "call_number": "+213794485511",
@@ -24,12 +24,17 @@
     {
       "display": "0794 48 55 11",
       "tel": "+213794485511",
-      "whatsapp": true
+      "whatsapp": false
     },
     {
       "display": "0657 18 30 20",
       "tel": "+213657183020",
       "whatsapp": false
+    },
+    {
+      "display": "0772 65 01 44",
+      "tel": "+213772650144",
+      "whatsapp": true
     }
   ],
   "hours": null,
