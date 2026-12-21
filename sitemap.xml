@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://auditomdz.com/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://auditomdz.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://auditomdz.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://auditomdz.com/"/>
+  </url>
+  <url>
+    <loc>https://auditomdz.com/fr/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://auditomdz.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://auditomdz.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://auditomdz.com/"/>
+  </url>
+</urlset>

@@ -1,0 +1,150 @@
+{
+  "_readme": "Every fact shown on the site lives here. null = still waiting for the client (TODO). Keys listed in _confirm have a value but the client must confirm it. After editing, run: python3 build.py",
+  "show_todo_markers": false,
+  "site_url": "https://auditomdz.com",
+  "name_ar": "مركز تصحيح السمع – الدكتور تومي نورالدين",
+  "name_fr": "Centre de Correction Auditive – Dr Toumi Noureddine",
+  "city_ar": "برج بوعريريج",
+  "city_fr": "Bordj Bou Arreridj",
+  "region_fr": "Bordj Bou Arreridj",
+  "country_code": "DZ",
+  "landmark_ar": "مقابل مصحة بهلولي",
+  "landmark_fr": "En face de la clinique Bahloul",
+  "street_address_ar": null,
+  "street_address_fr": null,
+  "postal_code": null,
+  "maps_url": null,
+  "geo": null,
+  "whatsapp_number": "213794485511",
+  "whatsapp_display": "+213 794 48 55 11",
+  "whatsapp_message_ar": "السلام عليكم، حاب ندير فحص السمع",
+  "whatsapp_message_fr": "Bonjour, je souhaite prendre rendez-vous pour un bilan auditif",
+  "call_number": "+213794485511",
+  "phones": [
+    {
+      "display": "0794 48 55 11",
+      "tel": "+213794485511",
+      "whatsapp": true
+    },
+    {
+      "display": "0657 18 30 20",
+      "tel": "+213657183020",
+      "whatsapp": false
+    }
+  ],
+  "hours": null,
+  "_hours_example": [
+    {
+      "days": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "label_ar": "السبت – الأربعاء",
+      "label_fr": "Samedi – Mercredi",
+      "opens": "08:30",
+      "closes": "17:00"
+    },
+    {
+      "days": [
+        "Thursday"
+      ],
+      "label_ar": "الخميس",
+      "label_fr": "Jeudi",
+      "opens": "08:30",
+      "closes": "12:30"
+    },
+    {
+      "days": [],
+      "label_ar": "الجمعة",
+      "label_fr": "Vendredi",
+      "closed": true
+    }
+  ],
+  "facebook_url": "https://www.facebook.com/profile.php?id=61589208135131",
+  "instagram_url": null,
+  "wilayas_ar": [],
+  "wilayas_fr": [],
+  "cnas_ar": null,
+  "cnas_fr": null,
+  "price_test_ar": null,
+  "price_test_fr": null,
+  "test_duration_ar": null,
+  "test_duration_fr": null,
+  "what_to_bring_ar": null,
+  "what_to_bring_fr": null,
+  "appointment_policy_ar": null,
+  "appointment_policy_fr": null,
+  "doctor_bio_ar": null,
+  "doctor_bio_fr": null,
+  "features": {
+    "discreet": true,
+    "rechargeable": true,
+    "smart": true,
+    "custom": true
+  },
+  "photos": {
+    "hero": {
+      "file": "fitting",
+      "widths": [
+        640,
+        960,
+        1200
+      ],
+      "width": 1200,
+      "height": 887,
+      "illustrative": true,
+      "alt_ar": "مختص يركّب جهاز سمع لرجل كبير في السن مبتسم",
+      "alt_fr": "Un spécialiste pose une aide auditive à un homme âgé souriant"
+    },
+    "doctor": {
+      "file": "doctor",
+      "widths": [
+        320,
+        480
+      ],
+      "width": 480,
+      "height": 480,
+      "alt_ar": "الدكتور تومي نورالدين",
+      "alt_fr": "Dr Toumi Noureddine"
+    },
+    "shop": {
+      "file": "shop",
+      "widths": [
+        640,
+        1080
+      ],
+      "width": 1080,
+      "height": 720,
+      "alt_ar": "واجهة مركز تصحيح السمع، مقابل مصحة بهلولي في برج بوعريريج",
+      "alt_fr": "Façade du centre de correction auditive, en face de la clinique Bahloul à Bordj Bou Arreridj"
+    },
+    "devices": {
+      "file": "devices",
+      "widths": [
+        640,
+        900
+      ],
+      "width": 900,
+      "height": 675,
+      "alt_ar": "جهاز سمع صغير بين صبعين، بجانب قطعة 10 دينار",
+      "alt_fr": "Une petite aide auditive tenue entre deux doigts, à côté d'une pièce de 10 dinars"
+    }
+  },
+  "_photos_example": {
+    "devices": {
+      "file": "devices",
+      "widths": [
+        640,
+        1280
+      ],
+      "width": 1280,
+      "height": 960,
+      "alt_ar": "…",
+      "alt_fr": "…"
+    }
+  },
+  "_confirm": {}
+}
